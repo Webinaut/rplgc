@@ -10,7 +10,7 @@ import "../styles/my-swiper-styles.scss";
 import Footer from "../components/Footer.astro";
 
 const FrontPagePhotos = import.meta.glob<{ default: ImageMetadata }>(
-  "../images/front-page/2027/*.{jpeg,jpg,png,webp,JPG}",
+  "../images/front-page/2027/*.{jpeg,jpg,png,webp}",
 );
 const HeroPhotos = Object.values(FrontPagePhotos);
 const { pageTitle } = Astro.props;
